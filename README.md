@@ -1,10 +1,13 @@
-# media-player ✧˖°
-a cute media player :)
+# media-player
 
-## to do list ⋆˙⟡.ೃ࿔⋆
+a cute media player
+
+## to do list
+
 - [x] fixing compiling problems with C++
 
 ### 1. navigation
+
 - [x] add buttons (pause/continue, previous/next,...)
 - [x] add text of metadata (name of artist, name of the song,...)
 - [x] make buttons play or stop a song
@@ -13,11 +16,13 @@ a cute media player :)
 - [ ] add a progress bar
 
 ### 2. file selection
+
 - [x] add a file menu
 - [x] the user can choose local music files
 - [ ] clicking on a music file allows the app to be used
 
 ### 3. design
+
 - [ ] display photo of the media playing
 - [ ] the user can change the color/theme of the app
 
