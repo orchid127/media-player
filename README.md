@@ -1,6 +1,9 @@
 # media-player
 
-a cute media player
+A cute media player made in C++.
+
+## Why chosing these techologies ?
+I want to learn game development later in life, so I wanted to familiarise myself with C++, a programming language often used in this field. I also used wxWidgets because they are cross platform, and I can use them as someone who develops on Linux.
 
 ## to do list
 
